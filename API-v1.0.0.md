@@ -36,9 +36,9 @@ GET `http://119.8.238.40:3000/api/v1/events?beginId=1&endId=100`
 
 #### Response Example
 - 成功的回傳
-```json
+```js
 {
-  powerby: "TideBit-DeFi api 1.0.0",
+  powerby: "BaiFa-TideBit api 1.0.0",
   success: true,
   code: "00000000",
   message: "Result of Tidebit events",
